@@ -36,7 +36,7 @@ h1{font-size:clamp(32px,5vw,54px);line-height:1.05;max-width:680px;margin:14px 0
 .pill{display:inline-block;margin-top:10px;background:var(--blue);color:white;padding:9px 13px;border-radius:999px;font-size:12px;font-weight:700;text-decoration:none}
 .notice{background:var(--pale);border:1px solid #cceaf5;padding:13px 15px;border-radius:14px;color:#315c74;font-size:13px;line-height:1.5}
 .page{display:none} .page.active{display:block;animation:fade .22s ease} @keyframes fade{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:none}}
-footer{background:#103b63;color:#d9edf7;padding:26px clamp(16px,4vw,54px);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer{background:#103b63;color:#d9edf7;padding:26px clamp(16px,4vw,54px);font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{color:#e7f7ff;text-decoration:none}footer a:hover{text-decoration:underline}footer .footer-contact{display:flex;gap:18px;flex-wrap:wrap;align-items:center}footer .footer-contact a{display:inline-flex;align-items:center;gap:7px}
 
 .home-feature-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(270px,.8fr);gap:18px;align-items:stretch;margin-top:30px}
 .home-intro .section-head{margin:0 0 14px}
@@ -195,7 +195,7 @@ footer{background:#103b63;color:#d9edf7;padding:26px clamp(16px,4vw,54px);font-s
 <section class="page" id="agenda"><div class="section-head"><div><h2>Agenda</h2><p>Próximas reuniones, encuentros y actividades.</p></div></div><div class="panel"><p>Un calendario para consultar fechas importantes y actividades del Consejo.</p><div class="notice">Todavía no se cargaron eventos ni fechas confirmadas.</div></div></section>
 <section class="page" id="participa"><div class="section-head"><div><h2>Participá</h2><p>Tu voz también forma parte del Consejo.</p></div></div><div class="grid"><div class="tile"><b>Propuestas</b><p>Un espacio para acercar ideas y proyectos.</p></div><div class="tile"><b>Consultas</b><p>Un canal para hacer preguntas y compartir inquietudes.</p></div><div class="tile"><b>Encuestas</b><p>Participá de consultas sobre temas de interés estudiantil.</p></div></div><div class="notice" style="margin-top:15px">Los formularios y canales de contacto se activarán cuando definamos cómo recibirá y administrará el CSE las participaciones.</div></section>
 </main>
-<footer><b>Consejo Secundario Estudiantil · Mar del Plata</b></footer>
+<footer><b>Consejo Secundario Estudiantil · Mar del Plata</b><div class="footer-contact"><a href="https://www.instagram.com/consejoestudiantilmdp/" target="_blank" rel="noopener noreferrer" aria-label="Instagram del Consejo">Instagram: @consejoestudiantilmdp</a><a href="mailto:consejoestudiantilmdp@gmail.com">Correo: consejoestudiantilmdp@gmail.com</a></div></footer>
 <script>
 const buttons=[...document.querySelectorAll('nav button')];
 function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));buttons.forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
