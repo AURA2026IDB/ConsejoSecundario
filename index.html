@@ -95,6 +95,17 @@ footer{background:#103b63;color:#d9edf7;padding:26px clamp(16px,4vw,54px);font-s
 .home-report-mini a{font-size:11px;font-weight:800;color:#176b9d;text-decoration:none;display:inline-block;margin-top:6px}
 @media(max-width:600px){.pdf-cover-image{height:300px}.latest-cover-image{height:190px}.home-report-mini{width:100%;height:180px;min-width:0;padding:10px}.home-report-mini img{width:72px;height:150px}}
 
+
+.participation-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.participation-tile{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 28px #123f6808}
+.participation-icon{width:42px;height:42px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:21px}
+.participation-tile h3{margin:0;color:var(--navy);font-size:19px}
+.participation-tile p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.participation-action{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;padding:11px 15px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-size:12px;font-weight:800}
+.participation-action:hover{background:var(--navy)}
+.news-interview-cover{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#eef5f8}
+.news-type{display:inline-block;font-size:10px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#287aa7;background:#eaf7fc;border-radius:999px;padding:6px 9px;margin-bottom:4px}
+
 </style>
 </head>
 <body>
@@ -166,6 +177,12 @@ footer{background:#103b63;color:#d9edf7;padding:26px clamp(16px,4vw,54px);font-s
    <p>Trabajo relacionado con la convivencia escolar, la prevención de situaciones de violencia y la necesidad de establecer herramientas de actuación y acompañamiento ante problemáticas que afectan a estudiantes.</p>
    <div class="news-actions"><a class="news-action" href="Protocolo%20para%20situaciones%20de%20bullying.pdf" target="_blank" rel="noopener">Leer el protocolo ↗</a></div></div>
   </article>
+  <article class="news-card" data-date="2026-11-13">
+   <a href="https://youtu.be/CeJvvYm1ODA" target="_blank" rel="noopener noreferrer" aria-label="Abrir entrevista original en YouTube"><img class="news-interview-cover" src="https://img.youtube.com/vi/CeJvvYm1ODA/hqdefault.jpg" alt="Miniatura original de la entrevista en YouTube" loading="lazy"></a>
+   <div class="news-card-body"><span class="news-type">Entrevista</span><div class="news-date">13 de noviembre de 2026</div><h3>Aplicación Salud Mental</h3>
+   <p>Entrevista en Trama Educativa sobre la iniciativa, su propuesta y su importancia para el bienestar de los jóvenes.</p>
+   <div class="news-actions"><a class="news-action" href="https://youtu.be/CeJvvYm1ODA" target="_blank" rel="noopener noreferrer">Ver entrevista ↗</a></div></div>
+  </article>
   <article class="news-card" data-date="2026-11-11">
    <div class="news-media-placeholder">Fotografías de la presentación · pendientes de incorporar</div>
    <div class="news-card-body"><div class="news-date">11 de noviembre de 2026</div><h3>Punto Seguro · App de Salud Mental</h3>
@@ -193,7 +210,15 @@ footer{background:#103b63;color:#d9edf7;padding:26px clamp(16px,4vw,54px);font-s
  </div>
 </section>
 <section class="page" id="agenda"><div class="section-head"><div><h2>Agenda</h2><p>Próximas reuniones, encuentros y actividades.</p></div></div><div class="panel"><p>Un calendario para consultar fechas importantes y actividades del Consejo.</p><div class="notice">Todavía no se cargaron eventos ni fechas confirmadas.</div></div></section>
-<section class="page" id="participa"><div class="section-head"><div><h2>Participá</h2><p>Tu voz también forma parte del Consejo.</p></div></div><div class="grid"><div class="tile"><b>Propuestas</b><p>Un espacio para acercar ideas y proyectos.</p></div><div class="tile"><b>Consultas</b><p>Un canal para hacer preguntas y compartir inquietudes.</p></div><div class="tile"><b>Encuestas</b><p>Participá de consultas sobre temas de interés estudiantil.</p></div></div><div class="notice" style="margin-top:15px">Los formularios y canales de contacto se activarán cuando definamos cómo recibirá y administrará el CSE las participaciones.</div></section>
+<section class="page" id="participa">
+ <div class="section-head"><div><h2>Participá</h2><p>Tu voz también forma parte del Consejo.</p></div></div>
+ <div class="panel" style="margin-bottom:16px"><p>El Consejo Estudiantil es un espacio abierto a todos los estudiantes. Podés sumarte, acercar tus ideas o hacernos llegar pedidos para trabajar juntos por nuestra comunidad educativa.</p></div>
+ <div class="participation-grid">
+  <article class="participation-tile"><div class="participation-icon" aria-hidden="true">🤝</div><h3>Sumate al Consejo</h3><p>¿Querés formar parte? Sumate a un espacio de participación, representación y trabajo por los estudiantes.</p><a class="participation-action" href="https://docs.google.com/forms/d/e/1FAIpQLSf3k1I7GlVIR-VrGR_fHyeHhicy7Tq4e0aSsvciU4g6B0XUBQ/viewform?usp=sharing" target="_blank" rel="noopener noreferrer">Sumarme al Consejo ↗</a></article>
+  <article class="participation-tile"><div class="participation-icon" aria-hidden="true">💡</div><h3>Enviá tu propuesta</h3><p>Compartí ideas, proyectos o iniciativas para mejorar nuestra comunidad educativa.</p><a class="participation-action" href="https://docs.google.com/forms/d/e/1FAIpQLScvCNydETJ3U6P0mHB_V5KY8reIt0jBy3YhLX0afDG0jN0xQw/viewform?usp=send_form" target="_blank" rel="noopener noreferrer">Enviar una propuesta ↗</a></article>
+  <article class="participation-tile"><div class="participation-icon" aria-hidden="true">📩</div><h3>Realizá un pedido</h3><p>Hacenos llegar solicitudes o necesidades para que podamos evaluarlas y buscar una respuesta.</p><a class="participation-action" href="https://forms.gle/acNY5PWegp36CTbn7" target="_blank" rel="noopener noreferrer">Realizar un pedido ↗</a></article>
+ </div>
+</section>
 </main>
 <footer><b>Consejo Secundario Estudiantil · Mar del Plata</b><div class="footer-contact"><a href="https://www.instagram.com/consejoestudiantilmdp/" target="_blank" rel="noopener noreferrer" aria-label="Instagram del Consejo">Instagram: @consejoestudiantilmdp</a><a href="mailto:consejoestudiantilmdp@gmail.com">Correo: consejoestudiantilmdp@gmail.com</a></div></footer>
 <script>
