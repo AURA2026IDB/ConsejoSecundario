@@ -1,0 +1,7 @@
+SITIO CSE OPTIMIZADO
+
+Publicar en Netlify: subir el contenido completo de esta carpeta (index.html, robots.txt, sitemap.xml y carpeta assets). No subir solo index.html porque utiliza imágenes externas locales dentro de assets.
+
+Después de publicar: Search Console > Sitemaps > enviar sitemap.xml. Luego inspeccionar la URL principal y solicitar indexación.
+
+Pendiente de confirmar por el Consejo: descripción oficial y vínculo real con FES y AULAS para añadir contenido visible preciso sin inventar datos.
